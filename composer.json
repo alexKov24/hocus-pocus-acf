@@ -1,0 +1,21 @@
+{
+    "name": "hocus-pocus/acf",
+    "description": "Code-first ACF field registration with Blade template support and dev-mode placeholders",
+    "type": "wordpress-plugin",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.0",
+        "eftec/bladeone": "^4.11"
+    },
+    "autoload": {
+        "psr-4": {
+            "HocusPocus\\": "src/"
+        },
+        "files": [
+            "src/functions.php"
+        ]
+    },
+    "config": {
+        "optimize-autoloader": true
+    }
+}
